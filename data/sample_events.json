@@ -1,17 +1,5 @@
 [
   {
-    "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
-    "date": "Mon, 30 Nov 2026",
-    "location": "TBC",
-    "host": "Deeplinks",
-    "applies": "Attend",
-    "tag": "Multilateral",
-    "angle": "Multilateral / policy & regulation",
-    "why": "Recently, the issue of “killer robots” in warfare took center stage at the United Nations’ Conference on Certain Conventional Weapons. Experts warned that there are few regulations in place on…",
-    "watch": "Sourced from Deeplinks — verify dates and AI relevance.",
-    "source": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
-  },
-  {
     "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
     "date": "Sat, 05 Dec 2026",
     "location": "TBC",
@@ -94,6 +82,18 @@
     "why": "Theme Collection: Sovereign AI and Digit 2026",
     "watch": "Sourced via WikiCFP — check agenda for AI harm/misuse sessions.",
     "source": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192613&copyownerid=197404"
+  },
+  {
+    "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+    "date": "Fri, 18 Dec 2026",
+    "location": "TBC",
+    "host": "Deeplinks",
+    "applies": "Attend",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed…",
+    "watch": "Sourced from Deeplinks — verify dates and AI relevance.",
+    "source": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands"
   },
   {
     "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
@@ -214,6 +214,18 @@
     "why": "In the first half of 2026, the Transported Asset Protection Association (TAPA EMEA) received reports of more than 9 000 cargo crime incidents across EU Member States, covering both theft and fraud,…",
     "watch": "Sourced from News — verify dates and AI relevance.",
     "source": "https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms"
+  },
+  {
+    "title": "New crackdown on criminal gangs exploiting ports to smuggle drugs",
+    "date": "2026-12-18T17:30",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "Multilateral",
+    "angle": "Multilateral / cross-sector harm",
+    "why": "New G7 agreement targets corrupt port workers, shipping fraud and the criminal profits fuelling international drug trafficking",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/new-crackdown-on-criminal-gangs-exploiting-ports-to-smuggle-drugs"
   },
   {
     "title": "UK sanctions Russian spies behind cyber-attack on Britain",
@@ -528,18 +540,6 @@
     "source": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=96777&copyownerid=143386"
   },
   {
-    "title": "FSA’s Food Crime Unit records busiest year on record",
-    "date": "2026-12-09T13:30",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "The Food Standards Agency’s (FSA) Board heard how the National Food Crime Unit (NFCU) has recorded its busiest year on record with increased disruption of criminal activity, more investigations and…",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/fsas-food-crime-unit-records-busiest-year-on-record"
-  },
-  {
     "title": "Top story - Parliament reforms - Boosting Parliament's integrity and strengthening trust",
     "date": "Tue, 25 Jul 2023",
     "location": "TBC",
@@ -610,6 +610,18 @@
     "why": "New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework"
+  },
+  {
+    "title": "Rebuilding industrial strength: Tech, defence and skilled jobs for Northern Ireland at the heart of PM's 10-year plan",
+    "date": "2026-12-18T15:54",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Northern Ireland will be home to one of four new semiconductor manufacturing clusters, as part of the Prime Minister&#39;s 10-year national plan.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/rebuildingindustrial-strength-tech-defence-and-skilled-jobs-for-northern-ireland-at-the-heart-of-pms-10-year-plan"
   },
   {
     "title": "NIST Study Shows How the Toxic Substances Mixed Into Fentanyl Vary Across the U.S. and Change Over Time",
@@ -828,6 +840,18 @@
     "source": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026"
   },
   {
+    "title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security…",
+    "date": "2026-12-18T18:12",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "Multilateral",
+    "angle": "Multilateral / governance & institutions",
+    "why": "UK Explanation of Vote delivered by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, following the UN Security Council vote on UNIFIL.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council"
+  },
+  {
     "title": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK…",
     "date": "2026-12-17T15:41",
     "location": "TBC",
@@ -862,18 +886,6 @@
     "why": "Researchers and manufacturers rely on the library to identify unknown compounds in food, drugs, cosmetics, the environment, body fluids, forensic evidence and even space rocks.",
     "watch": "Sourced from NIST News — verify dates and AI relevance.",
     "source": "https://www.nist.gov/news-events/news/2026/06/nist-expands-its-library-chemical-fingerprints-identify-unknown-substances"
-  },
-  {
-    "title": "NIST Mathematical Proof Supports Transition to a Continuous-Monitor-and-Update Security Model for AI Systems",
-    "date": "Tue, 09 Jun 2026",
-    "location": "TBC",
-    "host": "NIST News",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / technical AI",
-    "why": "The proof extends to AI the logic used by famed mathematician Kurt Gödel, whose incompleteness theorems have had a profound effect on math for nearly a century.",
-    "watch": "Sourced from NIST News — verify dates and AI relevance.",
-    "source": "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update"
   },
   {
     "title": "Global efforts intensify: Project MEDUSA steps up action against drug-facilitated sexual abuse",
@@ -1056,18 +1068,6 @@
     "source": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"
   },
   {
-    "title": "Building lasting health security",
-    "date": "2026-12-09T16:29",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "Health Innovation Minister James Frith led the UK delegation at a global ministerial conference on antimicrobial resistance (AMR) in Abuja, Nigeria.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference"
-  },
-  {
     "title": "New safety framework expands testing for innovative prototype vessels",
     "date": "2026-12-18T12:00",
     "location": "TBC",
@@ -1123,9 +1123,21 @@
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university",
+    "why": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended"
+  },
+  {
+    "title": "Conviction data by nationality: fact sheet",
+    "date": "2026-12-18T18:10",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Details on the publication of conviction data by nationality, why it is being released and how the figures should be interpreted.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
   },
   {
     "title": "10/2026: Budget 2026 – regulations and guidance update",
@@ -1150,18 +1162,6 @@
     "why": "The legal aid standard mileage rate is increasing from today, 17 December 2026.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/news/laa-mileage-rates-increase-from-today"
-  },
-  {
-    "title": "Two Trustees extended to the National Heritage Memorial Fund and The National Lottery Heritage Fund",
-    "date": "2026-12-17T12:00",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "The Prime Minister has extended the terms of Anna Eavis and Roisha Hughes CBE as Trustees of the National Memorial Heritage Fund and The National Lottery Heritage Fund",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/two-trustees-extended-to-the-national-heritage-memorial-fund-and-the-national-lottery-heritage-fund"
   },
   {
     "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
@@ -1632,6 +1632,18 @@
     "source": "https://www.ncsc.gov.uk/report/decrypting-diversity-2021-diversity-and-inclusion-in-cyber-security"
   },
   {
+    "title": "IAGCI invites tenders to evaluate selected Home Office country information products",
+    "date": "2026-12-18T15:41",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Potential reviewers of country of origin information on Nigeria, the Horn of Africa, and gangs and organised criminal groups in Latin America and the Caribbean are invited to submit expressions of…",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/iagci-invites-tenders-to-evaluate-selected-home-office-country-information-products"
+  },
+  {
     "title": "Current inspections",
     "date": "2026-12-17T10:28",
     "location": "TBC",
@@ -1740,30 +1752,6 @@
     "source": "https://www.gov.uk/government/news/rsh-publishes-its-q2-fire-remediation-survey"
   },
   {
-    "title": "Crackdown on ‘honour’-based abuse accelerated",
-    "date": "2026-12-17T09:19",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "Government campaign ramps up efforts to bring hidden abuse out of the shadows.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/crackdown-on-honour-based-abuse-accelerated"
-  },
-  {
-    "title": "Provisional tariff imposed on US imports of LLDPE",
-    "date": "2026-12-16T16:47",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "The TRA has imposed a provisional anti-dumping measure on imports of Linear Low-Density Polyethylene (LLDPE) from the USA",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/provisional-tariff-imposed-on-us-imports-of-lldpe"
-  },
-  {
     "title": "Secretary of State announces appointment to the Equality Commission for Northern Ireland",
     "date": "2026-12-18T12:00",
     "location": "TBC",
@@ -1774,6 +1762,18 @@
     "why": "The Secretary of State for Northern Ireland, the Right Honourable Sir Chris Bryant MP, has announced the appointment of one Commissioner (Emma Hutchinson) to the Equality Commission for Northern…",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/news/secretary-of-state-announces-appointment-to-the-equality-commission-for-northern-ireland--2"
+  },
+  {
+    "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
+    "date": "Fri, 18 Dec 2026",
+    "location": "TBC",
+    "host": "NIST News",
+    "applies": "Monitor",
+    "tag": "Cybersecurity",
+    "angle": "Cybersecurity / policy & regulation",
+    "why": "The study identifies a need to better measure hurricane wind speeds, assess the prevalence of rainwater intrusion, and address the real-world performance of asphalt shingles to further inform the…",
+    "watch": "Sourced from NIST News — verify dates and AI relevance.",
+    "source": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida"
   },
   {
     "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
