@@ -84,6 +84,30 @@
     "source": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192613&copyownerid=197404"
   },
   {
+    "title": "ACS-Boot: Efficient Randomized Smoothing for Robustness Certification on Resource-Constrained Edge Devices",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Attend",
+    "tag": "Multilateral",
+    "angle": "Multilateral / technical AI",
+    "why": "Randomized smoothing (RS) is a widely adopted certified defense offering provable robustness against adversarial attacks. Its plug-and-play nature, which requires only black-box access to the model,…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.29711"
+  },
+  {
+    "title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Attend",
+    "tag": "Multilateral",
+    "angle": "Multilateral / technical AI",
+    "why": "The growing adoption of open-weight large language models (LLMs) from public repositories introduces a supply-chain security risk. A checkpoint may preserve its expected capabilities while concealing…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.29739"
+  },
+  {
     "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
     "date": "Fri, 18 Dec 2026",
     "location": "TBC",
@@ -142,6 +166,18 @@
     "why": "At a New York forum cosponsored by six governments, OHCHR, the ICRC, The Elders and FLI, ministers and UN officials called on states to begin negotiating a legally binding instrument on autonomous…",
     "watch": "Sourced from Future of Life Institute — verify dates and AI relevance.",
     "source": "https://futureoflife.org/ai-policy/government-leaders-call-for-treaty-negotiations-on-autonomous-weapons-to-begin-in-november/"
+  },
+  {
+    "title": "Bounding the Illusion: A Formal and Empirical Account of Precision Inflation, Reproducibility, and Robustness in…",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Attend",
+    "tag": "Multilateral",
+    "angle": "Multilateral / technical AI",
+    "why": "Provenance-based intrusion detection systems often report precision above 0.90 on DARPA benchmarks. Many detectors identify attacks only after they have propagated through the system, so their alerts…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.29907"
   },
   {
     "title": "XAI 2027",
@@ -252,6 +288,18 @@
     "source": "https://www.un.org/en/card/209805"
   },
   {
+    "title": "ADTT: Identifying JavaScript Trackers via Interaction Simulation and Dynamic Taint Tracking",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "Privacy & Surveillance",
+    "angle": "Privacy & Surveillance / technical AI",
+    "why": "Modern websites commonly embed advertising and tracking service (ATS) JavaScript files, raising privacy concerns. To address this problem, prior work has proposed machine learning-based approaches…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.30492"
+  },
+  {
     "title": "Third United Nations Conference on Landlocked Developing Countries (LLDC3)",
     "date": "Tue, 24 Oct 2023",
     "location": "TBC",
@@ -262,6 +310,18 @@
     "why": "Third UN Conference on&nbsp; Landlocked Developing Countries&nbsp; Awaza, Turkmenistan&nbsp; 5-8 August&nbsp;2025&nbsp; Driving Progress through partnerships&nbsp; &nbsp; &nbsp; The United Nations…",
     "watch": "Sourced from United Nations — verify dates and AI relevance.",
     "source": "https://www.un.org/en/civil-society/third-united-nations-conference-landlocked-developing-countries-lldc3"
+  },
+  {
+    "title": "EAGLE: Scalable Privacy-Preserving Graph-based Anomaly Detection with Practical Cross-silo Partitioning",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "Multilateral",
+    "angle": "Multilateral / policy & regulation",
+    "why": "Graph-based anomaly detection (GAD) is critical for high-stake applications like financial fraud detection and network intrusion detection. However, the graph data involved often contains sensitive…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.30363"
   },
   {
     "title": "KDD-MLF 2025",
@@ -288,6 +348,18 @@
     "source": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026"
   },
   {
+    "title": "Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "Multilateral",
+    "angle": "Multilateral / technical AI",
+    "why": "Iterative retrieval-augmented generation (RAG) powers modern Web services including search engines and AI-driven platforms that operate over Web-scale corpora, incurring costs for both token…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.30341"
+  },
+  {
     "title": "RWS 2025",
     "date": "Event",
     "location": "Where",
@@ -300,6 +372,18 @@
     "source": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=183005&copyownerid=189704"
   },
   {
+    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.AI updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "Multilateral",
+    "angle": "Multilateral / technical AI",
+    "why": "Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided…",
+    "watch": "Sourced from cs.AI updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.29759"
+  },
+  {
     "title": "One security in focus: Europol announces its 2026 photo competition winner",
     "date": "TBC",
     "location": "TBC",
@@ -310,6 +394,30 @@
     "why": "Europol has announced the winner of Capture26, this year’s edition of its annual photo competition. Hundreds of submissions were received from across the EU and beyond, showcasing the excellent work…",
     "watch": "Sourced from News — verify dates and AI relevance.",
     "source": "https://www.europol.europa.eu/media-press/newsroom/news/one-security-in-focus-europol-announces-its-2026-photo-competition-winner"
+  },
+  {
+    "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "Privacy & Surveillance",
+    "angle": "Privacy & Surveillance / policy & regulation",
+    "why": "Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens. Because every step decodes through the shared output…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.30129"
+  },
+  {
+    "title": "The Illusion of Visual Erasure: An Empirical Security Analysis of Image, Document, and Container Redaction Failures,…",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.CR updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Visual redaction is routinely treated as an irreversible erasure boundary: practitioners blur credentials, mosaic faces, paint translucent dark markers, draw opaque rectangles in PDFs, or crop…",
+    "watch": "Sourced from cs.CR updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.30426"
   },
   {
     "title": "ICAIR 2024",
@@ -406,6 +514,18 @@
     "why": "Initial signatories include AI pioneers Yoshua Bengio and Geoffrey Hinton, leading media voices Steve Bannon and Glenn Beck, Obama's National Security Advisor Susan Rice, business trailblazers Steve…",
     "watch": "Sourced from Future of Life Institute — verify dates and AI relevance.",
     "source": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/"
+  },
+  {
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "date": "Mon, 21 Dec 2026",
+    "location": "TBC",
+    "host": "cs.AI updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's…",
+    "watch": "Sourced from cs.AI updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.29645"
   },
   {
     "title": "Trump ‘in the middle of China and Congress’ on AI issue, expert says",
@@ -576,6 +696,18 @@
     "source": "https://www.ncsc.gov.uk/report/cyber-threat-report-uk-legal-sector"
   },
   {
+    "title": "New industry and lower bills for communities in Wales through ten-year Plan for Britain",
+    "date": "2026-12-21T11:47",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "The plan sets out the Prime Minister&#39;s vision for a re-industrialised Wales where communities are helped through industrial transition rather than left behind.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain"
+  },
+  {
     "title": "CMA provisionally finds 13 businesses involved in illegal construction cartel",
     "date": "2026-12-18T09:30",
     "location": "TBC",
@@ -696,16 +828,16 @@
     "source": "https://futureoflife.org/press-release/fli-launches-multimillion-dollar-nationwide-ai-regulation-campaign/"
   },
   {
-    "title": "Keeping dialogue alive in a more dangerous Europe: UK statement to the OSCE",
-    "date": "2026-12-17T10:07",
+    "title": "UK-China Cooperation on Intellectual Property",
+    "date": "2026-12-21T09:08",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "Minister for Veterans and People, Calvin Bailey MBE MP, closes the UK&#39;s Chairpersonship of the OSCE Forum for Security Co-operation, underlining that the OSCE matters more than ever and that the…",
+    "tag": "Multilateral",
+    "angle": "Multilateral / policy & regulation",
+    "why": "The UK aims to promote the non-discriminatory and transparent application of IP rules within national IP regimes.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/speeches/keeping-dialogue-alive-in-a-more-dangerous-europe-uk-statement-to-the-osce"
+    "source": "https://www.gov.uk/government/case-studies/uk-china-cooperation-on-intellectual-property"
   },
   {
     "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
@@ -840,6 +972,18 @@
     "source": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026"
   },
   {
+    "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front…",
+    "date": "2026-12-21T17:05",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "Multilateral",
+    "angle": "Multilateral / governance & institutions",
+    "why": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Sudan.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur"
+  },
+  {
     "title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security…",
     "date": "2026-12-18T18:12",
     "location": "TBC",
@@ -850,30 +994,6 @@
     "why": "UK Explanation of Vote delivered by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, following the UN Security Council vote on UNIFIL.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council"
-  },
-  {
-    "title": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK…",
-    "date": "2026-12-17T15:41",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "Multilateral",
-    "angle": "Multilateral / governance & institutions",
-    "why": "UK Explanation of Vote delivered by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, following the UN Security Council vote on UNDOF.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
-  },
-  {
-    "title": "Circular 014/2026: legislative controls on new drugs",
-    "date": "2026-12-17T13:41",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "New legal controls on a number of harmful drugs, coming into force on 6 January 2027.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/publications/circular-0142026-legislative-controls-on-new-drugs"
   },
   {
     "title": "NIST Expands Its Library of ‘Chemical Fingerprints’ to Identify Unknown Substances",
@@ -1068,6 +1188,42 @@
     "source": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"
   },
   {
+    "title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+    "date": "2026-12-21T15:10",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact in adult patients.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines"
+  },
+  {
+    "title": "Driving home for Christmas? New parking rules take effect",
+    "date": "2026-12-21T11:15",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "New protections against unfair private parking charges come into force today, with stronger rights to appeal and charges capped at £20 for genuine mistakes.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/driving-home-for-christmas-new-parking-rules-take-effect"
+  },
+  {
+    "title": "Recommendations for the Prudential Regulation Committee: 2026 response",
+    "date": "2026-12-21T10:00",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Letter from the Governor of the Bank of England to the Chancellor of the Exchequer responding to the Treasury’s November 2024 recommendations to the Prudential Regulation Committee.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response"
+  },
+  {
     "title": "New safety framework expands testing for innovative prototype vessels",
     "date": "2026-12-18T12:00",
     "location": "TBC",
@@ -1104,28 +1260,16 @@
     "source": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season"
   },
   {
-    "title": "PM statement to the House of Commons: 17 December 2026",
-    "date": "2026-12-17T13:24",
+    "title": "Six new Trustees appointed to The British Museum Board",
+    "date": "2026-12-21T15:00",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "Prime Minister Andy Burnham&#39;s statement to the House of Commons.",
+    "why": "The Prime Minister has appointed Lord Peter Babudu, Dr Wayne Garvie, Professor Hanif Kara OBE, Lord Sadiq Khan, James Quincey and Sue Wilkinson OBE for a four year term.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026"
-  },
-  {
-    "title": "Young people urged to get free MenB jab as deadline extended",
-    "date": "2026-12-17T13:06",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended"
+    "source": "https://www.gov.uk/government/news/six-new-trustees-appointed-to-the-british-museum-board"
   },
   {
     "title": "Conviction data by nationality: fact sheet",
@@ -1150,18 +1294,6 @@
     "why": "Business rates information letters are issued by the Ministry of Housing, Communities and Local Government at regular intervals throughout the year.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
-  },
-  {
-    "title": "LAA mileage rates increase from today",
-    "date": "2026-12-17T13:23",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "The legal aid standard mileage rate is increasing from today, 17 December 2026.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/laa-mileage-rates-increase-from-today"
   },
   {
     "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
@@ -1428,28 +1560,28 @@
     "source": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
   },
   {
-    "title": "The UK Accelerator welcomes nine innovators to the NATO DIANA 2027 Accelerator Programme",
-    "date": "2026-12-10T12:45",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "Multilateral",
-    "angle": "Multilateral / governance & institutions",
-    "why": "The UK accelerator for NATO DIANA will work with innovators from the United States, Canada, Germany and the UK from January 2027",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/the-uk-accelerator-welcomes-nine-innovators-to-the-nato-diana-2027-accelerator-programme"
-  },
-  {
-    "title": "New appointments to the Food Standards Agency Board",
-    "date": "2026-12-17T16:41",
+    "title": "Sizewell sites win international award for environmental excellence",
+    "date": "2026-12-21T14:32",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / governance & institutions",
-    "why": "The Department of Health and Social Care (DHSC) has today announced two new appointments to the Food Standards Agency (FSA) Board.",
+    "why": "A joint NRS Sizewell A and Sizewell C project has been recognised for environmental excellence at the 2026 Green Apple Awards.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/new-appointments-to-the-food-standards-agency-board"
+    "source": "https://www.gov.uk/government/news/sizewell-sites-win-international-award-for-environmental-excellence"
+  },
+  {
+    "title": "Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument",
+    "date": "2026-12-21T10:01",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "Multilateral",
+    "angle": "Multilateral / governance & institutions",
+    "why": "The government has confirmed that Bloomberg and Tradeweb will support trading and pricing of DIGIT, as the UK moves towards issuing the G7’s first digitally native sovereign bond.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument"
   },
   {
     "title": "Quantum Physics Can Verify a Person’s Location, NIST Researchers Show",
@@ -1524,28 +1656,16 @@
     "source": "https://futureoflife.org/statement/attack-against-sam-altmans-home/"
   },
   {
-    "title": "CNC seeks cyber specialists to help protect UK nuclear sector",
-    "date": "2026-12-14T09:19",
+    "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+    "date": "2026-12-20T18:57",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
-    "tag": "Cybersecurity",
-    "angle": "Cybersecurity / cross-sector harm",
-    "why": "The CNC is recruiting cyber security specialists to strengthen its defences against evolving threats and help protect the UK&#39;s civil nuclear sector.",
+    "tag": "AI Governance",
+    "angle": "AI Governance / cross-sector harm",
+    "why": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive military data.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/cnc-seeks-cyber-specialists-to-help-protect-uk-nuclear-sector"
-  },
-  {
-    "title": "‘Shameless liar’ who created six false identities and faked cancer jailed for more than 10 years in £2.5 million pub…",
-    "date": "2026-12-11T17:27",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "Financial Crime",
-    "angle": "Financial Crime / cross-sector harm",
-    "why": "Fraudster behind bars after Insolvency Service uncovers years of deception",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud"
+    "source": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine"
   },
   {
     "title": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
@@ -1632,6 +1752,30 @@
     "source": "https://www.ncsc.gov.uk/report/decrypting-diversity-2021-diversity-and-inclusion-in-cyber-security"
   },
   {
+    "title": "56 American leaders awarded Marshall Scholarships to study in UK",
+    "date": "2026-12-21T14:57",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "The UK has awarded 56 Marshall Scholarships to outstanding Americans for fully funded postgraduate study, strengthening UK-US ties in America’s 250th year.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk"
+  },
+  {
+    "title": "Fake toys, no joy: Border Force warns families before Christmas",
+    "date": "2026-12-21T10:30",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Over 25,000 fake squishies seized as criminals cash in on this year’s must-have toys.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/fake-toys-no-joy-border-force-warns-families-before-christmas"
+  },
+  {
     "title": "IAGCI invites tenders to evaluate selected Home Office country information products",
     "date": "2026-12-18T15:41",
     "location": "TBC",
@@ -1668,16 +1812,16 @@
     "source": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope"
   },
   {
-    "title": "MHRA seeks views on software and AI medical devices improvements",
-    "date": "2026-12-11T10:01",
+    "title": "Certification Officer: Announcements",
+    "date": "2026-12-21T15:29",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission&#39;s recommendations.",
+    "why": "General announcements and latest decisions of the Certification Officer.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
+    "source": "https://www.gov.uk/government/news/certification-officer-announcements--2"
   },
   {
     "title": "Temporary disruption to some DWP online services",
@@ -1716,40 +1860,40 @@
     "source": "https://www.gov.uk/government/news/stronger-emergency-preparedness-to-improve-building-safety"
   },
   {
-    "title": "A message to the private security industry for Christmas 2026",
-    "date": "2026-12-17T14:10",
+    "title": "How to submit applications and complaints to the CAC",
+    "date": "2026-12-21T16:09",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "A message of thanks from our Chair Mike Cunningham CBE QPM and our Chief Executive Michelle Russell.",
+    "why": "The submission of applications and complaints to the CAC.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/a-message-to-the-private-security-industry-for-christmas-2026"
+    "source": "https://www.gov.uk/government/news/applications-and-complaints"
   },
   {
-    "title": "AAIB Report: Exodus Deltajet 500 Stingray, G-CMYY",
-    "date": "2026-12-17T10:01",
+    "title": "Member reappointed to the Building Digital UK Board",
+    "date": "2026-12-21T12:00",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "Fatal accident, Runway 11 at East Fortune Airfield, East Lothian, 8 May 2025",
+    "why": "The Secretary of State for Digital, Culture, Media and Sport has reappointed Stephen Unger as Non-Executive Director of the Building Digital UK (BDUK) Board from 1 January 2027 to 30 June 2028.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/aaib-report-exodus-deltajet-500-stingray-g-cmyy"
+    "source": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
   },
   {
-    "title": "RSH publishes its Q2 fire remediation survey",
-    "date": "2026-12-17T09:30",
+    "title": "People across England can help shape how local waterways are protected",
+    "date": "2026-12-21T11:26",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "RSH reports findings from latest Fire <mark>Safety</mark> Remediation Surveys of social housing landlords in England on 11 metre plus buildings",
+    "why": "Two consultations are now open on plans to improve the water environment in each region",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/rsh-publishes-its-q2-fire-remediation-survey"
+    "source": "https://www.gov.uk/government/news/people-across-england-can-help-shape-how-local-waterways-are-protected"
   },
   {
     "title": "Secretary of State announces appointment to the Equality Commission for Northern Ireland",
