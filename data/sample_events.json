@@ -36,6 +36,18 @@
     "source": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires"
   },
   {
+    "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+    "date": "Tue, 22 Dec 2026",
+    "location": "TBC",
+    "host": "Deeplinks",
+    "applies": "Attend",
+    "tag": "Cybersecurity",
+    "angle": "Cybersecurity / policy & regulation",
+    "why": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF…",
+    "watch": "Sourced from Deeplinks — verify dates and AI relevance.",
+    "source": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and"
+  },
+  {
     "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
     "date": "Thu, 17 Dec 2026",
     "location": "TBC",
@@ -58,6 +70,18 @@
     "why": "AIDMM 2027",
     "watch": "Sourced via WikiCFP — check agenda for AI harm/misuse sessions.",
     "source": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204305&copyownerid=182680"
+  },
+  {
+    "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+    "date": "Tue, 22 Dec 2026",
+    "location": "TBC",
+    "host": "Deeplinks",
+    "applies": "Attend",
+    "tag": "Privacy & Surveillance",
+    "angle": "Privacy & Surveillance / policy & regulation",
+    "why": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the…",
+    "watch": "Sourced from Deeplinks — verify dates and AI relevance.",
+    "source": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement"
   },
   {
     "title": "Theme Collection: Sovereign AI and Digit 2026",
@@ -274,18 +298,6 @@
     "why": "Europol has announced the winner of Capture26, this year’s edition of its annual photo competition. Hundreds of submissions were received from across the EU and beyond, showcasing the excellent work…",
     "watch": "Sourced from News — verify dates and AI relevance.",
     "source": "https://www.europol.europa.eu/media-press/newsroom/news/one-security-in-focus-europol-announces-its-2026-photo-competition-winner"
-  },
-  {
-    "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question…",
-    "date": "Tue, 22 Dec 2026",
-    "location": "TBC",
-    "host": "cs.AI updates on arXiv.org",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "Visually rich document question answering requires fine-grained evidence from text, figures, tables, and cross-page structures in long documents, often requiring a model to compose page retrieval,…",
-    "watch": "Sourced from cs.AI updates on arXiv.org — verify dates and AI relevance.",
-    "source": "https://arxiv.org/abs/2612.31885"
   },
   {
     "title": "ICAIR 2024",
@@ -1092,40 +1104,16 @@
     "source": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response"
   },
   {
-    "title": "New safety framework expands testing for innovative prototype vessels",
-    "date": "2026-12-18T12:00",
+    "title": "Waste company director pays £80,170 for flouting regulations",
+    "date": "2026-12-23T10:47",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "Maritime and Coastguard Agency guidance enables more areas to host trials by UK operators.",
+    "why": "An investigation by the Environment Agency has ended in the prosecution of a director for ignoring permitting <mark>regulations</mark> in storing refrigeration units.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/new-safety-framework-expands-testing-for-innovative-prototype-vessels"
-  },
-  {
-    "title": "Have your say on the future of Part K of the building regulations",
-    "date": "2026-12-18T10:24",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "…Help inform the Building <mark>Safety</mark> Regulator&#x27;s review of Part K and Approved Document K by sharing evidence, research and experience.…",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/have-your-say-on-the-future-of-part-k-of-the-building-regulations"
-  },
-  {
-    "title": "Eat, drink and be wary: stay safe this festive season",
-    "date": "2026-12-18T09:30",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink <mark>safety</mark> advice for people who take medicines or use medical devices.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season"
+    "source": "https://www.gov.uk/government/news/waste-company-director-pays-80170-for-flouting-regulations"
   },
   {
     "title": "Group Authority for registered paramedics",
@@ -1150,18 +1138,6 @@
     "why": "The Prime Minister has appointed Lord Peter Babudu, Dr Wayne Garvie, Professor Hanif Kara OBE, Lord Sadiq Khan, James Quincey and Sue Wilkinson OBE for a four year term.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/news/six-new-trustees-appointed-to-the-british-museum-board"
-  },
-  {
-    "title": "Conviction data by nationality: fact sheet",
-    "date": "2026-12-18T18:10",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "Details on the publication of conviction data by nationality, why it is being released and how the figures should be interpreted.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
   },
   {
     "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
@@ -1416,18 +1392,6 @@
     "source": "https://www.gov.uk/government/news/uk-statement-at-december-2026-world-trade-organization-general-council"
   },
   {
-    "title": "Learning lessons from international skills systems",
-    "date": "2026-12-14T16:50",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / governance & institutions",
-    "why": "A new study of how countries across the world track and respond to workforce skills challenges has been published by Skills England.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
-  },
-  {
     "title": "Sizewell sites win international award for environmental excellence",
     "date": "2026-12-21T14:32",
     "location": "TBC",
@@ -1524,6 +1488,18 @@
     "source": "https://futureoflife.org/statement/attack-against-sam-altmans-home/"
   },
   {
+    "title": "UK recycles nuclear submarine for first time",
+    "date": "2026-12-23T00:01",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "Nuclear & WMD",
+    "angle": "Nuclear & WMD / cross-sector harm",
+    "why": "A Royal Navy nuclear submarine that served the nation for decades has been structurally dismantled and prepared to be recycled for the first time.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time"
+  },
+  {
     "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
     "date": "2026-12-20T18:57",
     "location": "TBC",
@@ -1546,6 +1522,18 @@
     "why": "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than expected drug…",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution"
+  },
+  {
+    "title": "2 unregistered waste operators pay £7,918 in fines and costs",
+    "date": "2026-12-22T16:16",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / cross-sector harm",
+    "why": "Offenders prosecuted after failing to pay fixed penalty notices following roadside checks in Birmingham. This was part of a national crackdown on waste crime.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/2-unregistered-waste-operators-pay-7918-in-fines-and-costs"
   },
   {
     "title": "The threat from commercial cyber proliferation",
@@ -1620,6 +1608,18 @@
     "source": "https://www.ncsc.gov.uk/report/decrypting-diversity-2021-diversity-and-inclusion-in-cyber-security"
   },
   {
+    "title": "Government backs local journalism with £6 million funding while careers campaign reaches thousands of youngsters",
+    "date": "2026-12-23T14:45",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "50 local news providers awarded grants of up to £125,000 to support long-term sustainability and growth this Journalism Matters Week.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/government-backs-local-journalism-with-6-million-funding-while-careers-campaign-reaches-thousands-of-youngsters"
+  },
+  {
     "title": "Tighter grip on offenders as new tech tracks criminal movements in minutes",
     "date": "2026-12-22T10:50",
     "location": "TBC",
@@ -1680,16 +1680,52 @@
     "source": "https://www.gov.uk/government/news/current-inspections"
   },
   {
-    "title": "CDS RUSI Lecture: Establishing reality and offering hope",
-    "date": "2026-12-14T19:45",
+    "title": "UK Armed Forces keeping us safe this Christmas",
+    "date": "2026-12-23T11:26",
     "location": "TBC",
     "host": "News and communications",
     "applies": "Monitor",
     "tag": "AI Governance",
     "angle": "AI Governance / policy & regulation",
-    "why": "Full text from the annual lecture given by the Chief of the Defence Staff, Air Chief Marshal Sir Richard Knighton at the Royal United Services Institute in 2026.",
+    "why": "Defence and Scottish Secretaries thank those working to keep the nation safe.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope"
+    "source": "https://www.gov.uk/government/news/uk-armed-forces-keeping-us-safe-this-christmas"
+  },
+  {
+    "title": "Sellafield plant celebrates one of its best years ever",
+    "date": "2026-12-23T10:24",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Teams behind one of Sellafield’s most important facilities have produced a record breaking 2026",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/sellafield-plant-celebrates-one-of-its-best-years-ever"
+  },
+  {
+    "title": "Report 16/2026: Near miss between a passenger train and a track worker at Harpenden",
+    "date": "2026-12-23T09:57",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "RAIB has today released its report into a near miss between a passenger train and a track worker at Harpenden, Hertfordshire, 7 March 2026.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/report-162026-near-miss-between-a-passenger-train-and-a-track-worker-at-harpenden"
+  },
+  {
+    "title": "Certification Officer: Announcements",
+    "date": "2026-12-22T18:38",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "General announcements and latest decisions of the Certification Officer.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/certification-officer-announcements--2"
   },
   {
     "title": "Don't 'gift the risk': 4 in 10 Gen Z received fake beauty gifts for Christmas",
@@ -1702,18 +1738,6 @@
     "why": "Nearly four in ten Gen Z suspect they have been given fake beauty gifts as Christmas shoppers warned not to &#39;gift the risk.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/news/dont-gift-the-risk-4-in-10-gen-z-received-fake-beauty-gifts-for-christmas"
-  },
-  {
-    "title": "Certification Officer: Announcements",
-    "date": "2026-12-21T15:29",
-    "location": "TBC",
-    "host": "News and communications",
-    "applies": "Monitor",
-    "tag": "AI Governance",
-    "angle": "AI Governance / policy & regulation",
-    "why": "General announcements and latest decisions of the Certification Officer.",
-    "watch": "Sourced from News and communications — verify dates and AI relevance.",
-    "source": "https://www.gov.uk/government/news/certification-officer-announcements--2"
   },
   {
     "title": "Temporary disruption to some DWP online services",
