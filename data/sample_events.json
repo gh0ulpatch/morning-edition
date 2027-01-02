@@ -144,6 +144,18 @@
     "source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online"
   },
   {
+    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA…",
+    "date": "Sat, 02 Jan 2027",
+    "location": "TBC",
+    "host": "cs.AI updates on arXiv.org",
+    "applies": "Attend",
+    "tag": "EU Governance",
+    "angle": "EU Governance / policy & regulation",
+    "why": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on…",
+    "watch": "Sourced from cs.AI updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.49247"
+  },
+  {
     "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
     "date": "Fri, 18 Dec 2026",
     "location": "TBC",
@@ -190,6 +202,18 @@
     "why": "At a New York forum cosponsored by six governments, OHCHR, the ICRC, The Elders and FLI, ministers and UN officials called on states to begin negotiating a legally binding instrument on autonomous…",
     "watch": "Sourced from Future of Life Institute — verify dates and AI relevance.",
     "source": "https://futureoflife.org/ai-policy/government-leaders-call-for-treaty-negotiations-on-autonomous-weapons-to-begin-in-november/"
+  },
+  {
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "date": "Sat, 02 Jan 2027",
+    "location": "TBC",
+    "host": "cs.AI updates on arXiv.org",
+    "applies": "Attend",
+    "tag": "Cybersecurity",
+    "angle": "Cybersecurity / technical AI",
+    "why": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory…",
+    "watch": "Sourced from cs.AI updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.49216"
   },
   {
     "title": "XAI 2027",
@@ -432,6 +456,18 @@
     "source": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/"
   },
   {
+    "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+    "date": "Sat, 02 Jan 2027",
+    "location": "TBC",
+    "host": "cs.AI updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous…",
+    "watch": "Sourced from cs.AI updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.49404"
+  },
+  {
     "title": "Trump ‘in the middle of China and Congress’ on AI issue, expert says",
     "date": "Tue, 15 Dec 2026",
     "location": "TBC",
@@ -586,6 +622,18 @@
     "why": "The European Network of Fugitive Active Search Teams (ENFAST), supported by Europol, has delivered further operational results in the search for fugitives wanted for serious crimes across…",
     "watch": "Sourced from News — verify dates and AI relevance.",
     "source": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives"
+  },
+  {
+    "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+    "date": "Sat, 02 Jan 2027",
+    "location": "TBC",
+    "host": "cs.AI updates on arXiv.org",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / technical AI",
+    "why": "Cryo-electron microscopy (cryo-EM) density maps provide a common source of three-dimensional structural information for structure detection and automated model building, but most deep learning…",
+    "watch": "Sourced from cs.AI updates on arXiv.org — verify dates and AI relevance.",
+    "source": "https://arxiv.org/abs/2612.49778"
   },
   {
     "title": "Cyber Threat Report: UK Legal Sector",
@@ -1018,6 +1066,18 @@
     "why": "A nationwide conversation with more than 1,400 fishers, anglers, scientists and enforcement officers directly shaped the Bass Fisheries Management Plan.",
     "watch": "Sourced from News and communications — verify dates and AI relevance.",
     "source": "https://www.gov.uk/government/case-studies/designing-sea-bass-fishing-policy-with-lived-experience-and-participation"
+  },
+  {
+    "title": "Prime Minister's statement on the Middle East: 2 January 2027",
+    "date": "2027-01-02T13:45",
+    "location": "TBC",
+    "host": "News and communications",
+    "applies": "Monitor",
+    "tag": "AI Governance",
+    "angle": "AI Governance / policy & regulation",
+    "why": "This morning the Prime Minister Andy Burnham chaired a COBR meeting in response to developments in the Middle East.",
+    "watch": "Sourced from News and communications — verify dates and AI relevance.",
+    "source": "https://www.gov.uk/government/news/prime-ministers-statement-on-the-middle-east-2-january-2027"
   },
   {
     "title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
